@@ -1,0 +1,330 @@
+<!-- #region head -->
+<!doctype html>
+<html class="page" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Bang & Olufsen</title>
+    <link
+      rel="shortcut icon"
+      href="/layout_landing-page/assets/favicon-BOVy4LML.jpeg"
+      type="image/x-icon"
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    >
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <script
+      src="src/scripts/main.js"
+      defer
+    ></script>
+    <link rel="stylesheet" crossorigin href="/layout_landing-page/assets/index-CHnjpJqT.css">
+  </head>
+  <!-- #endregion -->
+  <body class="page__body">
+    <header class="header">
+      <div class="container">
+        <div class="header__content">
+          <div class="top-bar">
+            <a href="#" class="top-bar__logo-link">
+              <img
+                class="top-bar__logo"
+                src="data:image/png;base64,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"
+                alt="Bang & Olufsen logo"
+              >
+            </a>
+            <div class="top-bar__icons">
+              <a href="tel:+123455555555" class="icon icon--phone">
+                <span class="icon__text">+1 234 5555-55-55</span>
+              </a>
+              <a href="#menu" class="icon icon--menu"></a>
+            </div>
+          </div>
+          <div class="header__bottom">
+            <h1 class="header__title">
+              Your senses.
+              <br>
+              Set free.
+            </h1>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <aside class="page__menu menu" id="menu">
+      <div class="container">
+        <div class="top-bar menu__top">
+          <a href="#" class="top-bar__logo-link">
+            <img
+              class="top-bar__logo"
+              src="/layout_landing-page/assets/logo-3x-CUSGXoJZ.png"
+              alt="Bang & Olufsen logo"
+            >
+          </a>
+          <a href="#" class="icon icon--close"></a>
+        </div>
+        <div class="menu__bottom">
+          <nav class="nav menu__nav">
+            <ul class="nav__list">
+              <li class="nav__item">
+                <a class="nav__link" href="#recommended">Recommended</a>
+              </li>
+              <li class="nav__item">
+                <a class="nav__link" href="#categories">Categories</a>
+              </li>
+              <li class="nav__item">
+                <a class="nav__link" href="#about-us">About Us</a>
+              </li>
+              <li class="nav__item">
+                <a class="nav__link" href="#contact-us">Contact Us</a>
+              </li>
+            </ul>
+          </nav>
+          <a href="tel:+1 234 5555-55-55" class="menu__phone-number">
+            +1 234 5555-55-55
+          </a>
+          <a href="tel:+1 234 5555-55-55" class="menu__call-to-order">
+            Call to order
+          </a>
+        </div>
+      </div>
+
+    </aside>
+
+    <main class="main">
+      <div class="container">
+        <div class="main__content">
+
+          <section class="recommended" id="recommended">
+            <h2 class="section-title">Recommended</h2>
+            <div class="recommended__products">
+              <article class="product recommended__product">
+                <a class="product__photo-link" href="#">
+                  <img
+                    src="/layout_landing-page/assets/beosound-a5-2x-t3s1YW3T.png"
+                    alt="Beosound A5"
+                    class="product__photo"
+                  >
+                </a>
+                <a class="product__title-link" href="#">
+                  <h3 class="product__title">BEOSOUND A5</h3>
+                </a>
+                <p class="product__text">
+                  Huge sound anywhere – in the home or outdoors. Beosound A5 is a Wi-Fi and Bluetooth speaker with long-lasting battery and wireless charging built in.
+                </p>
+                <p class="product__price">$ 1299.00</p>
+              </article>
+              <article class="product recommended__product">
+                <a class="product__photo-link" href="#">
+                  <img
+                    src="/layout_landing-page/assets/beoplay-hx-2x-DdwHUP8y.png"
+                    alt="Beoplay HX"
+                    class="product__photo"
+                  >
+                </a>
+                <a class="product__title-link" href="#">
+                  <h3 class="product__title">Beoplay HX</h3>
+                </a>
+                <p class="product__text">
+                  Wireless noise-cancelling headphones. Listen in comfort whether you're on a call, working from home or taking a moment for yourself.
+                </p>
+                <p class="product__price">$ 499.00</p>
+              </article>
+              <article class="product recommended__product">
+                <a class="product__photo-link" href="#">
+                  <img
+                    src="/layout_landing-page/assets/beosound-theatre-2x-ZndR2MD4.png"
+                    alt="Beosound theatre"
+                    class="product__photo"
+                  >
+                </a>
+                <a class="product__title-link" href="#">
+                  <h3 class="product__title">Beosound theatre</h3>
+                </a>
+                <p class="product__text">
+                  Four patent-pending acoustic innovations in one sleek soundbar envelop you in sound from every angle. Made to fit any TV, and last for generations.
+                </p>
+                <p class="product__price">$ 3199.00</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="categories" id="categories">
+            <h2 class="section-title">Sound. Vision.<br>It's your pick.</h2>
+
+            <div class="categories__wrapper">
+              <article class="category">
+                <div class="category__photos">
+                  <a href="#" class="category__link">
+                    <img
+                      src="/layout_landing-page/assets/portable-speakers1-Cg6RofUf.png"
+                      alt="Portable speakers"
+                      class="category__photo"
+                    >
+                  </a>
+
+                  <a href="#" class="category__link">
+                    <img
+                      src="/layout_landing-page/assets/portable-speakers2-BS-sjU-2.png"
+                      alt="Portable speakers"
+                      class="category__photo"
+                    >
+                  </a>
+                </div>
+                <a class="category__title-link" href="#">
+                  <h3 class="category__title">Portable speakers</h3>
+                </a>
+              </article>
+
+              <article class="category">
+                <div class="category__photos">
+                  <a href="#" class="category__link">
+                    <img
+                      src="/layout_landing-page/assets/earphones1-DE0W2YnV.png"
+                      alt="Earphones"
+                      class="category__photo"
+                    >
+                  </a>
+
+                  <a href="#" class="category__link">
+                    <img
+                      src="/layout_landing-page/assets/earphones2-D3-cf0Hn.png"
+                      alt="Earphones"
+                      class="category__photo"
+                    >
+                  </a>
+                </div>
+                <a class="category__title-link" href="#">
+                  <h3 class="category__title">Earphones</h3>
+                </a>
+              </article>
+
+              <article class="category">
+                <div class="category__photos">
+                  <a href="#" class="category__link">
+                    <img
+                      src="/layout_landing-page/assets/smart-home1-seOOd7sS.png"
+                      alt="Smart home"
+                      class="category__photo"
+                    >
+                  </a>
+
+                  <a href="#" class="category__link">
+                    <img
+                      src="/layout_landing-page/assets/smart-home2-B3QU_JhC.png"
+                      alt="Smart home"
+                      class="category__photo"
+                    >
+                  </a>
+                </div>
+                <a class="category__title-link" href="#">
+                  <h3 class="category__title">Smart Home</h3>
+                </a>
+              </article>
+            </div>
+            <div class="categories__link-wrapper">
+              <a href="#" class="categories__link">View all</a>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <section class="about-us" id="about-us">
+        <img
+          src="/layout_landing-page/assets/image-about-us-2x-DvJkMopG.png"
+          alt="Bang and Olufsen vintage record player"
+          class="about-us__image"
+        >
+        <div class="about-us__text-wrapper">
+          <h2 class="section-title about-us__title">
+            Timeless, for 50 years and counting
+          </h2>
+          <p class="about-us__description">
+            <a class="about-us__logo-link" href="#">Bang & Olufsen</a> is expanding its Recreated Classics Program with the launch of Beosystems – a limited edition music system that transcends time by bridging the gap between one of our iconic designs from 1972 and today’s cutting-edge digital technology.
+          </p>
+        </div>
+      </section>
+
+      <div class="container">
+        <div class="main__content">
+          <section class="contact-us" id="contact-us">
+            <h2 class="section-title">Contact us</h2>
+
+            <div class="contact-us__wrapper">
+              <form
+                class="form"
+                onsubmit="this.reset(); return false;"
+                action="#"
+                method="post"
+              >
+
+                <input
+                  class="form__input"
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Name"
+                  required
+                  autocomplete="off"
+                >
+
+                <input
+                  class="form__input"
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="Email"
+                  required
+                  autocomplete="off"
+                >
+
+                <textarea
+                class="form__textarea"
+                id="contact-message"
+                name="message"
+                placeholder="Message"
+                required
+                autocomplete="off"
+                ></textarea>
+
+                <button type="submit" class="form__submit-btn">Send</button>
+              </form>
+
+              <div class="contact-us__contacts">
+                <div>
+                  <div class="contact-us__contacts-title">Phone</div>
+                  <a class="contact-us__contacts-information" href="tel:+123455555555">+1 234 5555-55-55</a>
+                </div>
+                <div>
+                  <div class="contact-us__contacts-title">Email</div>
+                  <a class="contact-us__contacts-information" href="mailto:hello@bang&olufsen.com">hello@bang&olufsen.com</a>
+                </div>
+                <div>
+                  <div class="contact-us__contacts-title">Address</div>
+                  <a
+                    href="https://maps.google.com/?q=400+first+ave+suite+700+Minneapolis+MN+55401"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-us__contacts-information"
+                  >
+                  400 first ave.<br>suite 700<br>Minneapolis, MN 55401
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer"></footer>
+  </body>
+</html>
